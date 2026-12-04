@@ -2,7 +2,8 @@
 
 Compliance evidence locker with cryptographic guarantees. Submit assessment artifacts, get tamper-evident, verifiable records.
 
-> **Status:** Active development — evidence gateway and locker services implemented ([#128](https://github.com/complytime-labs/complytime-core/issues/128)). Thin DB (Plan 3) and production infrastructure (Plan 4) are next.
+> [!WARNING]
+> **This repository is archived and no longer maintained.** ComplyTime Core was a proof of concept for the ComplyTime evidence platform. The code is kept read-only for reference. Open issues and pull requests were closed without being merged.
 >
 > **Built with AI:** Code, documentation, architecture decisions, and design specs are authored collaboratively with LLM tools. PRs are labeled `llm-assisted`.
 
